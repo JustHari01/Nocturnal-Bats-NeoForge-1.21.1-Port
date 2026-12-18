@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="nocturnalbats"
+version="1.1.0-alpha.1"
+displayName="Nocturnal Bats (Unofficial NeoForge Port)"
+authors="Estecka; unofficial adaptation by Hari_Porter"
+displayURL="https://modrinth.com/mod/nocturnal-bats"
+description="Unofficial AI-assisted port of Nocturnal Bats. Enables naturally spawning bats above sea level under sufficiently dark skies without changing artificial light, ambient spawn rules or biome support."
+[[dependencies.nocturnalbats]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.nocturnalbats]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="nocturnal-bats.mixins.json"

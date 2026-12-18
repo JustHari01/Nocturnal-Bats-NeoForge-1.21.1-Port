@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.hariporter.nocturnalbats.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BatSpawnMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
